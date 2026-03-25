@@ -1,0 +1,9 @@
+fastapi==0.109.2
+uvicorn==0.27.1
+pymongo==4.6.1
+redis==5.0.1
+httpx==0.25.2
+ollama==0.1.7
+pydantic==2.6.1
+python-dotenv==1.0.1
+apscheduler==3.10.4
