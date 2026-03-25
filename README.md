@@ -148,6 +148,22 @@ Main files:
 - `docs/project_report_package/README.md`
 - `docs/project_report_package/screenshots/*.png`
 
+## Module Documentation In `docs/`
+
+Code-based module reports are available in:
+
+- `docs/README.md`
+- `docs/backend_modules_reference.md`
+- `docs/frontend_modules_reference.md`
+- `docs/modules/01-authentication.md`
+- `docs/modules/02-sqli.md`
+- `docs/modules/03-xss.md`
+- `docs/modules/04-jwt.md`
+- `docs/modules/05-file-upload.md`
+- `docs/modules/06-idor.md`
+- `docs/modules/07-csrf.md`
+- `docs/modules/08-recon.md`
+
 ## Repository Structure
 
 ```text
